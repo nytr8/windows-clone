@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    background: url("https://4kwallpapers.com/images/wallpapers/windows-11-dark-mode-abstract-background-black-background-3440x1440-8710.jpg");
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+}
+
+#display {
+    width: 100%;
+    height: calc(100% - 50px);
+}
+
+#bar {
+    background-color: rgba(48, 48, 48, 0.63);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 10px;
+    color: white;
+
+}
+
+/* 
+#left {
+   
+} */
+
+#mid {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+#logoClick-div {
+    background-color: rgba(123, 123, 123, 0.587);
+    position: absolute;
+    bottom: 200%;
+    height: 500px;
+    width: 500px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    border: .1px solid rgb(90, 90, 90);
+    overflow: hidden;
+
+}
+
+#logoClick-div #top {
+
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.28);
+    width: 95%;
+    margin: auto;
+    margin-block: 10px;
+    height: 30px;
+    border-radius: 20px;
+    padding: 0px 10px;
+    gap: 10px;
+    border: .1px solid rgb(90, 90, 90);
+}
+
+#logoClick-div #mid {
+    height: calc(100% - 120px);
+}
+
+#logoClick-div #bottom {
+
+    width: 100%;
+    height: 70px;
+    background-color: rgb(39, 39, 39);
+    display: flex;
+    align-items: center;
+    padding: 0px 25px;
+    justify-content: space-between;
+    font-size: 2.5rem;
+}
+
+#logoClick-div #bottom i:nth-child(2) {
+    font-size: 1.2rem;
+}
+
+#profile {
+
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+
+#profile h4 {
+    font-weight: 200;
+    font-size: 13px;
+}
+
+
+.windows-logo {
+    font-size: 2rem;
+    background: linear-gradient(-45deg, #1b72ff, #aaceff);
+    -webkit-background-clip: text;
+    color: transparent;
+    transition: all .3s ease;
+
+}
+
+.windows-logo:active {
+    scale: .5;
+}
+
+.windows-logo:hover {
+    text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.412);
+}
+
+#mid #search {
+    background-color: rgba(88, 88, 88, 0.219);
+    backdrop-filter: blur(5px);
+    /* border-top: 0.1px solid white; */
+    padding: 7px 10px;
+    border-radius: 25px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 8px;
+}
+
+#right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#right i {
+    font-weight: 200;
+    font-size: 1.2rem;
+}
+
+#right>p {
+    text-align: center;
+    width: 40px;
+    text-wrap: wrap;
+}
